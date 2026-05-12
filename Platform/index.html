@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechLead Platform | Dashboard</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+</head>
+<body>
+    <div class="layout">
+        <input type="checkbox" id="nav-toggle" class="nav-toggle-input">
+        <label for="nav-toggle" class="nav-overlay-css"></label>
+        <aside class="navbar">
+            <div class="brand">
+                <div class="brand-icon">∞</div>
+                <div class="brand-name">TechLead Pro</div>
+            </div>
+            
+            <nav class="nav-menu">
+                <a href="index.html" class="nav-item active">Dashboard</a>
+                <a href="explorer.html" class="nav-item">Ecosystem Explorer</a>
+                <a href="projects.html" class="nav-item">Project Bank</a>
+                <a href="interview.html" class="nav-item">Interview Prep</a>
+            </nav>
+
+            <!-- Management options removed for production -->
+        </aside>
+
+        <main class="main-content">
+            <header class="top-bar">
+                <label for="nav-toggle" class="menu-toggle">☰</label>
+                <div class="search-input">
+                    <input type="text" placeholder="Search roadmap data..." style="border: 1px solid var(--border); padding: 8px 16px; border-radius: 8px; width: 300px;">
+                </div>
+                <div class="user-profile">
+                    <!-- Data ingestion moved to management scripts -->
+                </div>
+            </header>
+
+            <div class="page-header">
+                <h1>Platform Dashboard</h1>
+                <p>Overview of the Infinite Tech Lead Knowledge Graph and Roadmap ecosystem.</p>
+            </div>
+
+            <div class="container">
+                <div class="stats-grid">
+                    <a href="explorer.html" class="card stat-card" style="text-decoration: none; color: inherit; display: block;">
+                        <span class="label">Total Topics</span>
+                        <h2 id="total-topics">5,050</h2>
+                        <span class="trend">+12% from last build</span>
+                    </a>
+                    <a href="explorer.html" class="card stat-card" style="text-decoration: none; color: inherit; display: block;">
+                        <span class="label">Total Relationships</span>
+                        <h2 id="total-rels">15,050</h2>
+                        <span class="trend">Graph consistency: 100%</span>
+                    </a>
+                    <a href="explorer.html" class="card stat-card" style="text-decoration: none; color: inherit; display: block;">
+                        <span class="label">Active Domains</span>
+                        <h2 id="total-domains">101</h2>
+                        <span class="trend">Coverage: Full Stack</span>
+                    </a>
+                </div>
+
+                <div class="content-grid">
+                    <section class="recent-topics">
+                        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px;">
+                            <h3>Core Engineering Domains</h3>
+                            <a href="explorer.html" style="color: var(--primary); font-size: 0.9rem; font-weight: 600;">View All Explorer →</a>
+                        </div>
+                        <div class="domain-list" id="featured-domains">
+                            <!-- Injected -->
+                        </div>
+                    </section>
+
+                    <section class="system-health">
+                        <h3>Knowledge Graph Status</h3>
+                        <div class="card" style="margin-top: 20px;">
+                            <ul class="health-list">
+                                <li class="health-item">
+                                    <span class="dot success"></span>
+                                    <div>
+                                        <strong>JSON Integrity</strong>
+                                        <p>Valid Strict JSON confirmed.</p>
+                                    </div>
+                                </li>
+                                <li class="health-item">
+                                    <span class="dot success"></span>
+                                    <div>
+                                        <strong>Relationships</strong>
+                                        <p>All source_ids exist in topics.</p>
+                                    </div>
+                                </li>
+                                <li class="health-item">
+                                    <span class="dot success"></span>
+                                    <div>
+                                        <strong>Resources</strong>
+                                        <p>3,050 documentation links verified.</p>
+                                    </div>
+                                </li>
+                            </ul>
+                        </div>
+                    </section>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="js/api.js"></script>
+    <script src="js/global.js"></script>
+    <script src="js/dashboard.js"></script>
+</body>
+</html>

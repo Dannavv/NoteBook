@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Infinite Tech Lead Roadmap | Comprehensive Guide</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="app">
+        <nav class="sidebar">
+            <div class="sidebar-header">
+                <span class="logo">∞</span>
+                <h2>Tech Lead Roadmap</h2>
+            </div>
+            <div class="search-box">
+                <input type="text" id="topicSearch" placeholder="Search roadmap...">
+            </div>
+            <div class="nav-links" id="domainNav">
+                <!-- Domains will be injected here -->
+                <p class="nav-label">Loading Domains...</p>
+            </div>
+        </nav>
+
+        <main class="content">
+            <header class="article-header">
+                <div class="meta-info">Version 1.0.0 • Updated May 2026</div>
+                <h1>The Infinite Full Stack Tech Lead Roadmap</h1>
+                <p class="lead">A production-grade engineering knowledge graph covering the entire software ecosystem from foundational mastery to research-level expertise.</p>
+                
+                <div class="quick-stats">
+                    <div class="stat-item">
+                        <span class="stat-value" id="count-domains">0</span>
+                        <span class="stat-label">Domains</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-value" id="count-topics">0</span>
+                        <span class="stat-label">Topics</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-value" id="count-projects">0</span>
+                        <span class="stat-label">Projects</span>
+                    </div>
+                </div>
+            </header>
+
+            <section id="introduction">
+                <h2>Introduction</h2>
+                <p>Welcome to the most comprehensive engineering roadmap ever compiled. This guide is designed for engineers aiming for the **Tech Lead** and **Staff Engineer** levels. It treats software engineering not just as a set of tools, but as a deeply interconnected graph of first principles, architectural patterns, and production realities.</p>
+                <div class="alert note">
+                    <strong>Note:</strong> This article represents a live knowledge graph. Topics are linked by prerequisites and real-world dependencies.
+                </div>
+            </section>
+
+            <div id="roadmap-container">
+                <!-- Roadmap content will be injected here -->
+                <div class="loader-container">
+                    <div class="spinner"></div>
+                    <p>Compiling the infinite roadmap...</p>
+                </div>
+            </div>
+        </main>
+
+        <aside class="toc">
+            <h3>On this page</h3>
+            <ul id="toc-list">
+                <li><a href="#introduction">Introduction</a></li>
+                <!-- Dynamic TOC -->
+            </ul>
+        </aside>
+    </div>
+
+    <!-- Modal for Topic Details -->
+    <div id="topicModal" class="modal hidden">
+        <div class="modal-overlay"></div>
+        <div class="modal-container glass">
+            <button class="close-modal">&times;</button>
+            <div id="modalContent"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

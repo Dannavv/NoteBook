@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interview Prep | TechLead Platform</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/interview.css">
+</head>
+<body>
+    <div class="layout"><input type="checkbox" id="nav-toggle" class="nav-toggle-input"><label for="nav-toggle" class="nav-overlay-css"></label>
+        <aside class="navbar">
+            <div class="brand">
+                <div class="brand-icon">∞</div>
+                <div class="brand-name">TechLead Pro</div>
+            </div>
+            <nav class="nav-menu">
+                <a href="index.html" class="nav-item">Dashboard</a>
+                <a href="explorer.html" class="nav-item">Ecosystem Explorer</a>
+                <a href="projects.html" class="nav-item">Project Bank</a>
+                <a href="interview.html" class="nav-item active">Interview Prep</a>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <header class="top-bar">
+                <label for="nav-toggle" class="menu-toggle">☰</label>
+                <div class="breadcrumb">Knowledge Graph / Interviews</div>
+            </header>
+
+            <div class="page-header">
+                <h1>Interview Prep</h1>
+                <p>Curated list of technical questions mapped to engineering domains and top-tier tech company requirements.</p>
+            </div>
+
+            <div class="container">
+                <section class="explorer-controls card" style="margin-bottom: 32px; padding: 24px;">
+                    <div style="display: flex; gap: 20px; align-items: flex-end;">
+                        <label style="flex: 1;">
+                            <span class="search-label">Search Questions</span>
+                            <input id="interviewSearch" type="search" placeholder="Search by question, topic, or company..." style="width: 100%; margin-top: 8px; padding: 12px; border-radius: 10px; border: 1px solid var(--border);" />
+                        </label>
+                        <label>
+                            <span class="search-label">Company</span>
+                            <select id="companyFilter" class="explorer-select" style="margin-top: 8px; min-width: 180px;">
+                                <option value="all">All Companies</option>
+                                <option value="Google">Google</option>
+                                <option value="Meta">Meta</option>
+                                <option value="Amazon">Amazon</option>
+                                <option value="Apple">Apple</option>
+                                <option value="Netflix">Netflix</option>
+                                <option value="Microsoft">Microsoft</option>
+                            </select>
+                        </label>
+                    </div>
+                </section>
+                <div id="interview-container" class="interview-list">
+                    <div class="loader-container">
+                        <div class="spinner"></div>
+                        <p>Aggregating interview data...</p>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="js/api.js"></script>
+    <script src="js/global.js"></script>
+    <script src="js/interview.js"></script>
+</body>
+</html>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Bank | TechLead Platform</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/projects.css">
+</head>
+<body>
+    <div class="layout"><input type="checkbox" id="nav-toggle" class="nav-toggle-input"><label for="nav-toggle" class="nav-overlay-css"></label>
+        <aside class="navbar">
+            <div class="brand">
+                <div class="brand-icon">∞</div>
+                <div class="brand-name">TechLead Pro</div>
+            </div>
+            <nav class="nav-menu">
+                <a href="index.html" class="nav-item">Dashboard</a>
+                <a href="explorer.html" class="nav-item">Ecosystem Explorer</a>
+                <a href="projects.html" class="nav-item active">Project Bank</a>
+                <a href="interview.html" class="nav-item">Interview Prep</a>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <header class="top-bar">
+                <label for="nav-toggle" class="menu-toggle">☰</label>
+                <div class="breadcrumb">Knowledge Graph / Projects</div>
+            </header>
+
+            <div class="page-header">
+                <h1>Project Bank</h1>
+                <p>High-fidelity system implementation ideas mapped to the knowledge graph topics.</p>
+            </div>
+
+            <div class="container">
+                <section class="explorer-controls card" style="margin-bottom: 32px; padding: 24px;">
+                    <div style="display: flex; gap: 20px; align-items: flex-end;">
+                        <label style="flex: 1;">
+                            <span class="search-label">Filter Projects</span>
+                            <input id="projectSearch" type="search" placeholder="Search by name, technology, or complexity..." style="width: 100%; margin-top: 8px; padding: 12px; border-radius: 10px; border: 1px solid var(--border);" />
+                        </label>
+                        <label>
+                            <span class="search-label">Complexity</span>
+                            <select id="complexityFilter" class="explorer-select" style="margin-top: 8px; min-width: 160px;">
+                                <option value="all">All Levels</option>
+                                <option value="Low">Low</option>
+                                <option value="Medium">Medium</option>
+                                <option value="High">High</option>
+                                <option value="Very High">Very High</option>
+                            </select>
+                        </label>
+                    </div>
+                </section>
+                <div id="projects-container" class="projects-grid">
+                    <div class="loader-container">
+                        <div class="spinner"></div>
+                        <p>Loading project blueprints...</p>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="js/api.js"></script>
+    <script src="js/global.js"></script>
+    <script src="js/projects.js"></script>
+</body>
+</html>

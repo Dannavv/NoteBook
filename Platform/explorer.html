@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ecosystem Explorer | TechLead Platform</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/explorer.css">
+</head>
+<body>
+    <div class="layout"><input type="checkbox" id="nav-toggle" class="nav-toggle-input"><label for="nav-toggle" class="nav-overlay-css"></label>
+        <aside class="navbar">
+            <div class="brand">
+                <div class="brand-icon">∞</div>
+                <div class="brand-name">TechLead Pro</div>
+            </div>
+            <nav class="nav-menu">
+                <a href="index.html" class="nav-item">Dashboard</a>
+                <a href="explorer.html" class="nav-item active">Ecosystem Explorer</a>
+                <a href="projects.html" class="nav-item">Project Bank</a>
+                <a href="interview.html" class="nav-item">Interview Prep</a>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <header class="top-bar">
+                <label for="nav-toggle" class="menu-toggle">☰</label>
+                <div class="breadcrumb">Knowledge Graph / Explorer</div>
+                <div class="filters">
+                    <select id="domainFilter" class="explorer-select">
+                        <option value="all">All Domains</option>
+                    </select>
+                </div>
+            </header>
+
+            <div class="page-header">
+                <h1>Ecosystem Explorer</h1>
+                <p>Navigate through the entire software engineering graph. Explore technical nodes and their relationships.</p>
+            </div>
+
+            <div class="container">
+                <section class="explorer-controls card">
+                    <div class="explorer-controls-top">
+                        <div>
+                            <h3>Browse Topics</h3>
+                            <p>Filter by domain, search by concept, or jump into a focused track.</p>
+                        </div>
+                        <div id="resultsSummary" class="results-summary">Loading topics...</div>
+                    </div>
+                    <div class="explorer-search-row">
+                        <label class="explorer-search">
+                            <span class="search-label">Search</span>
+                            <input id="topicSearch" type="search" placeholder="Try: React, caching, distributed systems..." />
+                        </label>
+                    </div>
+                    <div class="chip-panel">
+                        <div class="chip-panel-label">Focus tracks</div>
+                        <div id="categoryFilters" class="chip-row"></div>
+                    </div>
+                </section>
+
+                <div id="explorer-content" class="explorer-main">
+                    <!-- Dynamic rendering of domains and topics -->
+                    <div class="loader-container">
+                        <div class="spinner"></div>
+                        <p>Mapping the ecosystem...</p>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="js/api.js"></script>
+    <script src="js/global.js"></script>
+    <script src="js/explorer.js"></script>
+</body>
+</html>
